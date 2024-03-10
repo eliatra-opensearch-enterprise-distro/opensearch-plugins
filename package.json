@@ -9,8 +9,8 @@
   "devDependencies": {},
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/opensearch-project/opensearch-plugins.git"
+    "url": "git+https://github.com/eliatra-opensearch-enterprise-distro/opensearch-plugins.git"
   },
   "license": "Apache-2.0",
-  "homepage": "https://github.com/opensearch-project/opensearch-plugins"
+  "homepage": "https://github.com/eliatra-opensearch-enterprise-distro/opensearch-plugins"
 }

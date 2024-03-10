@@ -55,7 +55,7 @@ meta gh issue list
 ### Add a New Plugin
 
 ```sh
-meta project import plugin git@github.com:opensearch-project/plugin.git
+meta project import plugin git@github.com:eliatra-opensearch-enterprise-distro/plugin.git
 ```
 
 ### Create or Update Labels in All Plugin Repos
